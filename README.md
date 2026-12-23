@@ -19,6 +19,3 @@ When you are stuck on a clue or a partial board, a structured workflow saves tim
 
 A good reference tool should support learning, not replace it. You can use [5 letter words](https://5letter-words.io/) to verify spelling patterns, compare near-synonyms when two answers both fit the length, and build a personal list of tricky words you want to remember. Over time, reviewing why a specific letter combination works builds stronger intuition for anagrams, word ladders, and editorial clues.
 
-## Preparing the Project for Deployment
-
-On the technical side, keeping this repository clean makes hosting much easier. Starting with a minimal `package.json`, a clear entry point in `index.js`, and documented project notes in `README.md` gives you a solid baseline for local testing and cloud deployment. As the project grows, you can expand from static documentation into searchable word lists, filters for starting or ending letters, and fast client-side lookups without overcomplicating the initial release.
