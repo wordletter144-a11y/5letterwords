@@ -1,11 +1,12 @@
 {
-  "name": "5letterwords",
+  "name": "5letterwords-guide",
   "version": "1.0.0",
+  "private": true,
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "markdown-it": "15.2.0"
   }
 }
