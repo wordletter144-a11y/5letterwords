@@ -2,7 +2,7 @@
 
 Five-letter word puzzles have become a daily habit for millions of readers, students, and language enthusiasts around the world. Whether you enjoy newspaper crosswords, daily grid games, or vocabulary drills, having a reliable five-letter word finder changes how quickly you move from a vague clue to the right answer. At **5letterwords**, the goal is to make word discovery straightforward, transparent, and genuinely helpful rather than cluttered with guesswork.
 
-## Why Five-Letter Words Are uniquely Challenging
+## Why Five-Letter Words Are Uniquely Challenging
 
 In English, five-letter words sit at an interesting crossroads. They are long enough to require pattern recognition, vowel placement, and awareness of common consonant clusters, yet short enough that a single wrong letter can send your search in the wrong direction. Words ending in `-ED`, `-ING` equivalents like `-ER` or `-LY`, or starting with `ST-`, `CH-`, `TR-`, and `SH-` appear frequently, while rarer letters such as `Q`, `X`, `Z`, and `J` narrow the pool dramatically once confirmed.
 
@@ -17,7 +17,7 @@ When you are stuck on a clue or a partial board, a structured workflow saves tim
 
 ## Using 5letterwords in Your Daily Workflow
 
-A good reference tool should support learning, not replace it. You can use <a href="https://5letter-words.io/">5 letter words</a> to verify spelling patterns, compare near-synonyms when two answers both fit the length, and build a personal list of tricky words you want to remember. Over time, reviewing why a specific letter combination works builds stronger intuition for anagrams, word ladders, and editorial clues.
+A good reference tool should support learning, not replace it. You can use [5 letter words](https://5letter-words.io/) to verify spelling patterns, compare near-synonyms when two answers both fit the length, and build a personal list of tricky words you want to remember. Over time, reviewing why a specific letter combination works builds stronger intuition for anagrams, word ladders, and editorial clues.
 
 ## Preparing the Project for Deployment
 
